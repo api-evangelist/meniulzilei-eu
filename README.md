@@ -64,5 +64,128 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Meniul Zilei is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://meniulzilei.eu/
+Meniul Zilei (meniulzilei.eu), operated by GENERAL CONS TRADE SRL (CUI 42686401), is a free Romanian web service that aggregates the daily lunch menus ("meniul zilei") of restaurants across Romanian cities, with dishes, prices in RON, serving hours, phone numbers and a dated archive of past menus. Partner restaurants publish their own menus. It exposes a public read-only MCP connector for Claude and ChatGPT and a partner MCP server for restaurants, plus an llms.txt index.
+
+**Areas:** Company · Restaurants · Food · Menus · Romania · MCP · Local Search
+
+## Meniul Zilei on APIs.io
+
+Everything profiled for Meniul Zilei is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/meniulzilei-eu/](https://apis.io/providers/meniulzilei-eu/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Meniul Zilei Public API](https://apis.io/apis/meniulzilei-eu/public-api/) — Free, keyless, read-only JSON API (version 1) for today's lunch menus ("meniul zilei") from restaurants in Romanian cities. Endpoints are /cities,…
+- [Meniul Zilei Public MCP Connector](https://apis.io/apis/meniulzilei-eu/public-mcp/) — Public read-only MCP server (Streamable HTTP, no login) for AI assistants such as Claude and ChatGPT. Its documented tools are cauta_meniul_zilei,…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Examples (2)
+
+Example requests and responses.
+
+- [Meniul Zilei Cities Reghin Today](https://apis.io/examples/meniulzilei-eu/meniulzilei-eu-cities-reghin-today/)
+- [Meniul Zilei Public Api V1 Index](https://apis.io/examples/meniulzilei-eu/meniulzilei-eu-public-api-v1-index/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Meniul Zilei Authentication](https://apis.io/security/meniulzilei-eu/meniulzilei-eu-authentication/)
+- [Meniul Zilei Domain Security](https://apis.io/security/meniulzilei-eu/meniulzilei-eu-domain-security/)
+- [Meniul Zilei Vulnerability Disclosure](https://apis.io/security/meniulzilei-eu/meniulzilei-eu-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Meniul Zilei Scopes](https://apis.io/scopes/meniulzilei-eu/meniulzilei-eu-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Meniul Zilei Plans Pricing](https://apis.io/plans/meniulzilei-eu/meniulzilei-eu-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Meniul Zilei Rate Limits](https://apis.io/rate-limits/meniulzilei-eu/meniulzilei-eu-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://meniulzilei.eu/)
+- [Documentation](https://meniulzilei.eu/mcp/)
+- [Support](https://meniulzilei.eu/contact)
+- [Terms of service](https://meniulzilei.eu/termeni)
+- [Privacy policy](https://meniulzilei.eu/confidentialitate)
+
+## API Evangelist rating
+
+**Kin Score 31.6** — thin · rubric 0.42.1 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 0.0 |
+| Contract governance | 16.4 |
+| Operational transparency | 35.2 |
+| Developer ergonomics | 25.6 |
+| Access clarity | 40.0 |
+
+**Agent readiness 32.6** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 40.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/meniulzilei-eu/](https://apis.io/providers/meniulzilei-eu/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Meniul Zilei: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/meniulzilei-eu/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
